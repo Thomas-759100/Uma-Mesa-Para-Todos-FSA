@@ -1,0 +1,169 @@
+
+
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Uma Mesa Para Todos</title>
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #baf3ba;
+      color: #333;
+      line-height: 1.6;
+    }
+    header, .sobre, .aviso, .integrantes, .receitas {
+      padding: 40px;
+      margin: 40px auto;
+      border-radius: 16px;
+      max-width: 900px;
+      opacity: 0;
+      transform: translateY(30px);
+      animation: fadeIn 1s ease forwards;
+    }
+    header { background: #cfe9d6; }
+    .sobre { background: #dff0df; }
+    .aviso { background: #fff7e6; border: 1px dashed rgb(255, 0, 0); }
+    .integrantes { background: #e6f2e6; }
+    .integrantes .card {
+      background: #2f6846;
+      color: white;
+      margin: 15px 10px;
+      padding: 15px 20px;
+      border-radius: 12px;
+      display: inline-block;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .integrantes .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 6px 16px rgba(0,0,0,0.2);
+    }
+    .integrantes .card a { color: white; text-decoration: none; }
+    .receita {
+      background: #e9f5e9;
+      margin: 30px 0;
+      padding: 20px;
+      border-radius: 16px;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .receita:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 6px 16px rgba(0,0,0,0.2);
+    }
+    .receita img {
+      width: 100%;
+      max-width: 300px;
+      border-radius: 12px;
+      display: block;
+      margin: 0 auto 15px;
+    }
+    h1, h2 {
+      color: #2d572c;
+      margin-bottom: 20px;
+    }
+    p { margin-bottom: 15px; }
+
+    /* Fade-in sequencial */
+    header { animation-delay: 0.2s; }
+    .sobre { animation-delay: 0.6s; }
+    .aviso { animation-delay: 1s; }
+    .integrantes { animation-delay: 1.4s; }
+    .receitas { animation-delay: 1.8s; }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+  <header data-aos="fade-down">
+    <h1>Uma Mesa Para Todos</h1>
+  </header>
+
+  <section class="sobre" data-aos="fade-up">
+    <h2>Sobre o Projeto</h2>
+    <p>O site Uma Mesa para Todos surgiu da urgência de
+  enfrentar um desafio real e invisível para muitos: a
+insegurança alimentar. Dados de um estudo
+baseado em Lopes (1993) mostram que, apesar de
+57,2% das famílias entrevistadas já terem ouvido
+falar sobre alimentação alternativa, menos da
+metade realmente a utilizam. As principais
+barreiras apontadas foram a falta de interesse,
+orientação e credibilidade. Isso evidencia uma
+lacuna de informação e apoio, especialmente
+entre as populações de baixa renda.</p>
+  </section>
+
+  <section class="aviso" data-aos="zoom-in">
+    <h2>Aviso</h2>
+    <p>⚠️ <strong>Aviso importante sobre alimentação alternativa:</strong><br>
+   Antes de adotar substituições ou dietas restritivas, busque orientação de profissionais habilitados (nutricionistas ou médicos). Pessoas com alergias, intolerâncias, condições clínicas ou necessidades específicas devem redobrar a atenção com rótulos, contaminação cruzada e adequação nutricional.
+   As informações aqui têm caráter educativo. Em caso de dúvidas ou sintomas, procure atendimento especializado. </p>
+  </section>
+
+  <section class="integrantes">
+  <h2>Integrantes do projeto</h2>
+  <div class="card">✉️ Rian Gustavo de Paula Silva - <a href="mailto:rian.758981@graduacao.fsa.br">rian.758981@graduacao.fsa.br</a></div><br>
+  <div class="card">✉️ Rodrigo Alohi dos Santos Friolani - <a href="mailto:rodrigo.759373@graduacao.fsa.br">rodrigo.759373@graduacao.fsa.br</a></div><br>
+  <div class="card">✉️ Enzo Macedo Gitti - <a href="mailto:enzo.757917@graduacao.fsa.br">enzo.757917@graduacao.fsa.br</a></div><br>
+  <div class="card">✉️ Thomas Elmo Oliveira Costa - <a href="mailto:thomas.759100@graduacao.fsa.br">thomas.759100@graduacao.fsa.br</a></div><br>
+  <div class="card">✉️ Ryan Pericks Destro - <a href="mailto:ryan.757053@graduacao.fsa.br">ryan.757053@graduacao.fsa.br</a></div>
+</section>
+
+  <section class="receitas" data-aos="fade-left">
+  <div class="receita"
+    <h3>Lasanha de abobrinha low carb</h3>
+    <img src="img/receita1.png" alt="Lasanha de abobrinha low carb">
+    <h4>Ingredientes:</h4>
+    <ul><li>2 abobrinhas grandes</li><li>300g de molho de tomate caseiro</li><li>250g de queijo muçarela</li><li>200g de ricota</li><li>Manjericão fresco a gosto</li><li>Azeite, sal e pimenta-do-reino a gosto</li></ul><h4>Modo de preparo:</h4><ol><li>Corte a abobrinha em fatias finas.</li><li>Monte em camadas: molho, abobrinha, ricota, queijo.</li><li>Repita até acabar os ingredientes.</li><li>Finalize com muçarela e leve ao forno por 30 minutos a 200°C.</li></ol></div>
+  <div class="receita">
+    <h3>Hambúrguer de grão-de-bico</h3>
+    <img src="img/receita2.png" alt="Hambúrguer de grão-de-bico">
+    <h4>Ingredientes:</h4>
+    <ul><li>2 xícaras de grão-de-bico cozido</li><li>1 cebola pequena picada</li><li>2 dentes de alho</li><li>1 colher de sopa de azeite</li><li>1/2 xícara de farinha de aveia</li><li>Temperos: sal, páprica, cominho</li></ul><h4>Modo de preparo:</h4><ol><li>Processe o grão-de-bico com cebola, alho e temperos.</li><li>Misture com a farinha de aveia até dar liga.</li><li>Modele hambúrgueres e grelhe em frigideira antiaderente.</li></ol></div>
+  <div class="receita">
+    <h3>Panqueca de banana com aveia</h3>
+    <img src="img/receita3.png" alt="Panqueca de banana com aveia">
+    <h4>Ingredientes:</h4>
+    <ul><li>2 bananas maduras</li><li>2 ovos</li><li>4 colheres de sopa de aveia em flocos</li><li>Canela a gosto</li></ul><h4>Modo de preparo:</h4><ol><li>Amasse as bananas e misture com ovos e aveia.</li><li>Adicione canela.</li><li>Unte uma frigideira e asse pequenas panquecas até dourar.</li></ol></div>
+  <div class="receita">
+    <h3>Escondidinho de mandioca vegano</h3>
+    <img src="img/receita4.png" alt="Escondidinho de mandioca vegano">
+    <h4>Ingredientes:</h4>
+    <ul><li>500g de mandioca cozida</li><li>200ml de leite de coco</li><li>1 cebola picada</li><li>2 dentes de alho</li><li>2 xícaras de lentilhas cozidas</li><li>Azeite, sal, pimenta e cheiro-verde</li></ul><h4>Modo de preparo:</h4><ol><li>Faça um purê de mandioca com leite de coco.</li><li>Refogue cebola e alho, junte as lentilhas e temperos.</li><li>Monte em camadas: lentilha e purê por cima.</li><li>Asse por 20 minutos a 180°C.</li></ol></div>
+  <div class="receita">
+    <h3>Salada colorida com molho tahine</h3>
+    <img src="img/receita5.png" alt="Salada colorida com molho tahine">
+    <h4>Ingredientes:</h4>
+    <ul><li>1 cenoura ralada</li><li>1 beterraba ralada</li><li>1 pepino em cubos</li><li>Folhas verdes variadas</li><li>2 colheres de sopa de tahine</li><li>Suco de 1 limão</li><li>Sal e azeite</li></ul><h4>Modo de preparo:</h4><ol><li>Misture todos os vegetais em uma tigela.</li><li>Prepare o molho com tahine, limão, sal e azeite.</li><li>Regue a salada com o molho e sirva.</li></ol></div>
+  <div class="receita">
+    <h3>Risoto de cogumelos vegano</h3>
+    <img src="img/receita6.png" alt="Risoto de cogumelos vegano">
+    <h4>Ingredientes:</h4>
+    <ul><li>2 xícaras de arroz arbóreo</li><li>200g de cogumelos variados</li><li>1 cebola picada</li><li>2 dentes de alho</li><li>1,5 litro de caldo de legumes</li><li>1 colher de sopa de azeite</li><li>Salsinha fresca</li></ul><h4>Modo de preparo:</h4><ol><li>Refogue cebola e alho no azeite.</li><li>Adicione os cogumelos fatiados.</li><li>Coloque o arroz e vá adicionando o caldo aos poucos.</li><li>Mexa até ficar cremoso e finalize com salsinha.</li></ol></div>
+  <div class="receita">
+    <h3>Torta integral de legumes</h3>
+    <img src="img/receita7.png" alt="Torta integral de legumes">
+    <h4>Ingredientes:</h4>
+    <ul><li>2 xícaras de farinha integral</li><li>3 ovos</li><li>1/2 xícara de óleo</li><li>1 xícara de leite</li><li>1 colher de sopa de fermento</li><li>Legumes refogados a gosto</li></ul><h4>Modo de preparo:</h4><ol><li>Bata ovos, leite e óleo.</li><li>Adicione farinha e fermento.</li><li>Coloque metade da massa em forma untada.</li><li>Adicione os legumes e cubra com o restante da massa.</li><li>Asse a 180°C por 35 minutos.</li></ol></div>
+  <div class="receita">
+    <h3>Quibe de abóbora assado</h3>
+    <img src="img/receita8.png" alt="Quibe de abóbora assado">
+    <h4>Ingredientes:</h4>
+    <ul><li>2 xícaras de trigo para quibe</li><li>2 xícaras de abóbora cozida e amassada</li><li>1 cebola picada</li><li>Hortelã e salsinha a gosto</li><li>Azeite, sal e pimenta</li></ul><h4>Modo de preparo:</h4><ol><li>Hidrate o trigo para quibe.</li><li>Misture com abóbora, cebola e temperos.</li><li>Coloque em assadeira, regue com azeite.</li><li>Asse por 30 minutos a 200°C.</li></ol></div>
+  <div class="receita">
+    <h3>Smoothie verde energético</h3>
+    <img src="img/receita9.png" alt="Smoothie verde energético">
+    <h4>Ingredientes:</h4>
+    <ul><li>2 bananas congeladas</li><li>1 folha de couve</li><li>1 maçã picada</li><li>200ml de água de coco</li><li>1 colher de sopa de chia</li></ul><h4>Modo de preparo:</h4><ol><li>Bata todos os ingredientes no liquidificador até ficar homogêneo.</li><li>Sirva gelado.</li></ol></div>
+  <div class="receita">
+    <h3>Brownie vegano de cacau</h3>
+    <img src="img/receita10.png" alt="Brownie vegano de cacau">
+    <h4>Ingredientes:</h4>
+    <ul><li>2 xícaras de farinha de trigo</li><li>1 xícara de cacau em pó</li><li>1 xícara de açúcar mascavo</li><li>1/2 xícara de óleo de coco</li><li>1 xícara de leite vegetal</li><li>1 colher de sopa de fermento</li></ul><h4>Modo de preparo:</h4><ol><li>Misture todos os ingredientes secos.</li><li>Adicione líquidos e mexa bem.</li><li>Coloque em forma untada e asse a 180°C por 25 minutos.</li></ol></div></section></body></html>
